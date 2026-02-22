@@ -47,9 +47,16 @@ The script requires the following tools to be installed and available in your sy
     recca
     takeover
 
-Contributions
+## 👥 Contributors
+
+- **[indomitus](https://github.com/indomitus069)** - Developer and Maintainer
+
+---
+
+## Contributions
 
 Contributions and feedback are welcome! If you find a bug, have an idea for a feature, or want to contribute code, feel free to open an issue or a pull request.
-License
+
+## License
 
 This script is licensed under the MIT License. Feel free to use and modify it for your own purposes, as long as you comply with the license terms.
